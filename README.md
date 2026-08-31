@@ -19,7 +19,7 @@
 - 🎓 Estudiante / desarrollador aprendiendo **PHP, MySQL y desarrollo web**
 - 🌱 Actualmente reforzando bases de datos y buenas prácticas de programación
 - 💬 Pregúntame sobre cualquier cosa, no lo dudes!!
-- ⚡ Me gusta construir proyectos pequeños parra practicar contigo!1
+- ⚡ Me gusta construir proyectos pequeños parra practicar contigo!
 
 ---
 
