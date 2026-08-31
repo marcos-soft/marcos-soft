@@ -36,6 +36,8 @@
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tu-usuario&show_icons=true&theme=default" alt="Estadísticas de GitHub" />
-</p>
+<div align="center">
+  <p>
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=marcos-soft&theme=radical&hide_border=true" alt="GitHub Streak" />
+  </p>
+</div>
